@@ -1,7 +1,8 @@
 # Dmitrii M.
 
 ![spinner](spinner.svg) 
-`mdq` · data engineer · nyc
+
+mdq · data engineer · nyc
 
 keep pipelines boring.
 
