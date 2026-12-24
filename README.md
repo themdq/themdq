@@ -1,9 +1,8 @@
-# Hi, I'm Dmitrii
+# Dmitrii M.
 
-![spinner](spinner.svg)
+![spinner](spinner.svg) 
+`mdq` · data engineer · nyc
 
-I'm a data engineer in New York. I build data pipelines and the backends around them. So far that's meant high-throughput systems, developer tooling and threat intelligence.
+keep pipelines boring.
 
-**Usually reaching for** Python, SQL, Airflow, dbt, Snowflake, Postgres, FastAPI, Docker, AWS
-
-[mdq.sh](https://mdq.sh) · [LinkedIn](https://linkedin.com/in/themdq) · [dmitrii@malashikh.in](mailto:dmitrii@malashikh.in)
+[malashikh.in](https://malashikh.in) · [mdq.sh](https://mdq.sh) · [linkedin](https://linkedin.com/in/themdq) · [dmitrii@malashikh.in](mailto:dmitrii@malashikh.in)
